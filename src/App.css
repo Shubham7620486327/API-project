@@ -5,33 +5,23 @@
   box-sizing: border-box;
 }
 
-body {
-  background: #171b2b;
-  font-family: Arial;
-  
-}
-
-.clock {
-  width: 350px;
-  margin: 150px auto;
-  padding: 30px;
-  text-align: center;
-  background: #292f45;
-  color: white;
-  border-radius: 15px;
-  box-shadow: 0 5px 20px #000;
+div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
 }
 
 h1 {
-  margin-bottom: 25px;
+  color: black;
 }
 
-h2 {
-  font-size: 35px;
-  color: #7ee7ff;
-  margin-bottom: 15px;
-}
-
-h3 {
-  font-size: 16px;
+button {
+  padding: 12px 25px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
 }
